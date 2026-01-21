@@ -1,0 +1,342 @@
+/* Reset e configurações básicas */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(135deg, #2c3e50, #4a6491);
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Navegação */
+nav {
+    background-color: #34495e;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav li {
+    margin: 0 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+nav a.active {
+    background-color: #3498db;
+}
+
+/* Conteúdo principal */
+main {
+    padding: 2rem 0;
+    min-height: 70vh;
+}
+
+h2 {
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #3498db;
+}
+
+h3 {
+    color: #2980b9;
+    margin-bottom: 0.8rem;
+}
+
+/* Seção de introdução */
+.intro {
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.intro p {
+    margin-bottom: 1rem;
+}
+
+/* Grid de princípios */
+.principles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.principle-card {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.principle-card:hover {
+    transform: translateY(-5px);
+}
+
+.principle-card:nth-child(1) {
+    border-top: 4px solid #3498db;
+}
+
+.principle-card:nth-child(2) {
+    border-top: 4px solid #2ecc71;
+}
+
+.principle-card:nth-child(3) {
+    border-top: 4px solid #e74c3c;
+}
+
+.principle-card:nth-child(4) {
+    border-top: 4px solid #f39c12;
+}
+
+.principle-card:nth-child(5) {
+    border-top: 4px solid #9b59b6;
+}
+
+.principle-card:nth-child(6) {
+    border-top: 4px solid #1abc9c;
+}
+
+/* Seção de navegação */
+.navigation-prompt {
+    text-align: center;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Rodapé */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 3rem;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+/* Estilos específicos para outras páginas */
+.content-section {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+}
+
+.topic-list {
+    list-style-type: none;
+    margin-left: 1rem;
+    margin-top: 1rem;
+}
+
+.topic-list li {
+    margin-bottom: 0.8rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.topic-list li:before {
+    content: "•";
+    color: #3498db;
+    font-size: 1.5rem;
+    position: absolute;
+    left: 0;
+}
+
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.color-card {
+    padding: 1.5rem;
+    border-radius: 8px;
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.format-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    background-color: white;
+}
+
+.format-table th,
+.format-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.format-table th {
+    background-color: #f2f2f2;
+    color: #333;
+    font-weight: 600;
+}
+
+.format-table tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav li {
+        margin: 5px 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .principles-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .color-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .format-table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+/* Estilos para a página de tendências */
+.trend-card {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.trend-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos para a página de acessibilidade */
+.compliance-levels {
+    display: flex;
+    justify-content: space-between;
+    margin: 2rem 0;
+}
+
+.level {
+    text-align: center;
+    padding: 1rem;
+    border-radius: 8px;
+    flex: 1;
+    margin: 0 10px;
+}
+
+.level-a {
+    background-color: #e8f4fc;
+    border: 2px solid #3498db;
+}
+
+.level-aa {
+    background-color: #d5f4e6;
+    border: 2px solid #2ecc71;
+}
+
+.level-aaa {
+    background-color: #f4e8fc;
+    border: 2px solid #9b59b6;
+}
+
+.logo-vf {
+  height: 60px;          /* ajuste conforme o visual */
+}
+
+.textos h1 {
+  margin: 0;
+}
+
+.textos p {
+  margin: 4px 0 0 0;
+  font-size: 14px;
+}
+.titulo-area {
+  display: flex;
+  align-items: center;     /* alinha verticalmente */
+  justify-content: center; /* CENTRALIZA no meio da página */
+  gap: 20px;
+  width: 100%;
+  text-align: left;        /* mantém texto alinhado corretamente */
+}
+
